@@ -1,0 +1,8 @@
+# Robots.txt for PlexAura - AI Venture Studio
+User-agent: *
+Allow: /
+Allow: /about
+Allow: /contact
+
+# Sitemap location
+Sitemap: https://plexaura.io/sitemap.xml

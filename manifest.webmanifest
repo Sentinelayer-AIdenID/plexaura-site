@@ -1,0 +1,21 @@
+{
+  "name": "PlexAura - AI Venture Studio",
+  "short_name": "PlexAura",
+  "description": "AI venture studio focused on governance-grade infrastructure, identity-aware agent systems, and production software execution",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#D4AF37",
+  "icons": [
+    {
+      "src": "/android-chrome-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/android-chrome-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
